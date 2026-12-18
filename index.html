@@ -1,18 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Inter:wght@400;500;700&family=Pacifico&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonu Kumar — AI Data Specialist · LLM Evaluation · Data Analytics</title>
+<meta name="description" content="Sonu Kumar: B.Tech CSE (AI & DS) graduate working on LLM evaluation, agentic AI benchmarks, data analytics and full-stack AI apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="ld-logo">SK</div><div class="ld-bar"><i></i></div></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<header class="nav" id="top">
+  <a href="#top" class="brand">SK</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="links">
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#work">Work</a>
+    <a href="#playground">Playground <sup class="new">new</sup></a>
+    <a href="#experience">Experience</a>
+    <a href="#research">Research</a>
+    <button class="theme" id="theme" aria-label="Toggle light/dark theme">◐</button>
+    <a href="#contact" class="pill magnetic">Let's talk →</a>
+  </nav>
+</header>
 
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0 minimum-scale=1"
-    />
+<main>
+<section class="hero">
+  <div class="hero-left">
+    <p class="status"><span class="dot"></span> Open to full-time roles · available immediately</p>
+    <h1>I work on <br><span class="typed" id="typed">LLM evaluation</span><span class="caret">|</span></h1>
+    <p class="lead"><strong>Sonu Kumar</strong>, AI Data Specialist and Data Analyst. I build benchmarks that test AI agents, analyse data end to end, and ship full-stack AI apps.</p>
+    <div class="ctas">
+      <a href="#work" class="btn primary magnetic">See my work →</a>
+      <a href="#playground" class="btn magnetic">Try the eval playground</a>
+      <a href="assets/Sonu_Kumar_Resume.pdf" class="btn ghost magnetic" download>Résumé (PDF)</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/35sonu" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a href="https://www.linkedin.com/in/sonu-kumar-s3540/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      <a href="mailto:work.sonukumar03@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span id="termFile">benchmark-run.log</span><span class="live"><b></b>LIVE</span><button id="pause" title="Pause / play" aria-label="Pause or play">❚❚</button><button id="replay" title="Replay">↻</button></div>
+      <div class="term-tabs" id="termTabs" role="tablist"></div>
+      <div class="term-prog"><i id="termProg"></i></div>
+      <pre id="termText" aria-live="polite"></pre>
+      <form class="term-in" id="termIn" autocomplete="off"><span>sonu@portfolio:~$</span><input id="termCmd" placeholder="type 'help' and press Enter" aria-label="Terminal command"></form>
+      <p class="term-note">Example replays, for illustration. Click a tab or type a command.</p>
+    </div>
+    <div class="stats">
+      <div><b data-count="250">0</b><span>+ repos reviewed into benchmark tasks</span></div>
+      <div><b data-count="500">0</b><span>+ LLM responses ranked for RLHF</span></div>
+      <div><b data-count="300">0</b><span>+ LeetCode problems solved</span></div>
+      <div><b>8.1</b><span>CGPA, B.Tech CSE (AI &amp; DS)</span></div>
+    </div>
+  </div>
+</section>
 
-    <title>Sonu Kumar Portfolio</title>
-  </head>
-  <body  >
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Python</span><span>SQL</span><span>LLM Evaluation</span><span>Agentic AI</span><span>RLHF</span><span>Docker</span><span>Harbor</span><span>FastAPI</span><span>Next.js</span><span>React</span><span>PostgreSQL</span><span>TensorFlow</span><span>Power BI</span><span>pandas</span><span>Groq AI</span><span>AWS</span>
+  <span>Python</span><span>SQL</span><span>LLM Evaluation</span><span>Agentic AI</span><span>RLHF</span><span>Docker</span><span>Harbor</span><span>FastAPI</span><span>Next.js</span><span>React</span><span>PostgreSQL</span><span>TensorFlow</span><span>Power BI</span><span>pandas</span><span>Groq AI</span><span>AWS</span>
+</div></div>
+
+<section id="about" class="reveal">
+  <h2 class="sec"><span>01</span> About</h2>
+  <div class="about">
+    <img src="assets/sonu.jpg" alt="Portrait of Sonu Kumar" class="portrait" width="400" height="400">
+    <div>
+      <p>I'm a <strong>2026 B.Tech graduate in Computer Science (AI &amp; Data Science)</strong> from G.L. Bajaj Institute of Technology and Management, Greater Noida. I have 6 months of industry experience across <strong>Mu Sigma</strong> and <strong>Ethara AI</strong>.</p>
+      <p>At Ethara AI I built repository-based benchmarks with Docker and Harbor, analysed coding-agent trajectories, and tested the benchmarks adversarially to close reward-hacking gaps. At Mu Sigma I cleaned and modelled pharmaceutical business data and turned client questions into structured analytical problems.</p>
+      <p>Outside work I build full-stack apps: an AI invoice analytics workspace, and WasteWise, a computer-vision platform for waste management.</p>
+      <ul class="facts">
+        <li><em>location</em> India · open to relocation</li>
+        <li><em>focus</em> LLM evaluation · data analytics · AI apps</li>
+        <li><em>now</em> looking for AI data, analytics and AI engineering roles</li>
+      </ul>
+      <dl class="keyfacts">
+        <div><dt>Role</dt><dd>AI Data Specialist / Data Analyst</dd></div>
+        <div><dt>Education</dt><dd>B.Tech CSE (AI &amp; DS), 2022–2026</dd></div>
+        <div><dt>Open to</dt><dd>Full-time · onsite / hybrid / remote</dd></div>
+      </dl>
+      <div class="ctas small">
+        <a class="btn" href="assets/Sonu_Kumar_Resume.pdf" download>Download résumé</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sonu-kumar-s3540/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/35sonu" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="faq">
+        <details><summary>What do you actually do in LLM evaluation?</summary><p>I turn real GitHub issues into benchmark tasks, write the tests and reference solutions, run AI coding agents on them in Docker/Harbor, and read their trajectories to see where they fail or game the reward.</p></details>
+        <details><summary>What is "reward hacking" and how do you catch it?</summary><p>It's when an agent passes the checks without really solving the task, for example by hard-coding outputs. I probe benchmarks adversarially and add hidden cases until shortcuts stop paying off.</p></details>
+        <details><summary>Are you more of an analyst or an engineer?</summary><p>Both. At Mu Sigma I worked as a decision scientist on pharma data. In my projects I build the whole stack: SQL schemas, FastAPI/Express backends, React/Next.js dashboards and ML models.</p></details>
+        <details><summary>When can you join?</summary><p>Immediately. I'm open to relocating and to onsite, hybrid or remote roles.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack" class="reveal">
+  <h2 class="sec"><span>02</span> Tools I use to ship</h2>
+  <div class="stack">
+    <div class="card"><h3>AI &amp; Evaluation</h3><p>LLM evaluation · Agentic AI · RLHF · Rubric design · Adversarial testing · Harbor · Groq AI · LangChain · TensorFlow</p></div>
+    <div class="card"><h3>Data &amp; Analytics</h3><p>Python · SQL · pandas · matplotlib · Excel · Power BI · Tableau · Recharts · ETL · Data cleaning · Forecasting</p></div>
+    <div class="card"><h3>Backend &amp; Web</h3><p>FastAPI · Node.js · Express.js · Next.js · React · React Native · TypeScript · REST APIs · Prisma</p></div>
+    <div class="card"><h3>Databases &amp; Cloud</h3><p>PostgreSQL · MongoDB · Neon · Supabase · Docker · AWS · Vercel · Render · Git · GitHub</p></div>
+    <div class="card"><h3>Fundamentals</h3><p>C++ · Data structures &amp; algorithms · OR-Tools · Automated testing · Code review</p></div>
+  </div>
+  <div class="bars">
+    <div class="bar"><span>Python &amp; SQL</span><i style="--w:92%"></i></div>
+    <div class="bar"><span>LLM evaluation &amp; benchmarks</span><i style="--w:88%"></i></div>
+    <div class="bar"><span>Data analysis &amp; BI</span><i style="--w:85%"></i></div>
+    <div class="bar"><span>Full-stack (React / Next.js / FastAPI)</span><i style="--w:80%"></i></div>
+    <div class="bar"><span>ML / Deep learning</span><i style="--w:75%"></i></div>
+    <div class="bar"><span>Docker &amp; cloud</span><i style="--w:72%"></i></div>
+  </div>
+  <p class="bars-note">Bar lengths are my own estimate of my comfort with each area.</p>
+</section>
+
+<section id="services" class="reveal">
+  <h2 class="sec"><span>✦</span> What I can do for your team</h2>
+  <div class="steps">
+    <div class="card step"><b>01</b><h3>Evaluate AI</h3><p>Design rubrics and benchmarks, rank model outputs for RLHF, and find where agents fail or cheat.</p></div>
+    <div class="card step"><b>02</b><h3>Analyse data</h3><p>Clean messy data, model it in SQL, and turn it into dashboards and clear business answers.</p></div>
+    <div class="card step"><b>03</b><h3>Ship AI apps</h3><p>Build and deploy full-stack apps with LLMs, ML models, APIs and tests.</p></div>
+  </div>
+</section>
+
+<section id="work" class="reveal">
+  <h2 class="sec"><span>03</span> Projects: AI, data and full-stack</h2>
+  <div class="filters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="ai">AI / ML</button>
+    <button data-f="data">Data</button>
+    <button data-f="web">Web &amp; Apps</button>
+  </div>
+  <div class="projects" id="projects"></div>
+</section>
+
+<section id="playground" class="reveal">
+  <h2 class="sec"><span>✦</span> Eval playground: be the AI judge</h2>
+  <p class="sub">This is the kind of work I do every day. Read the task, compare two model answers, score them against a rubric, then see how the judge's verdict changes.</p>
+  <div class="pg">
+    <div class="card">
+      <small class="lbl">Task</small>
+      <p class="task">"Using only the source text, how much did route optimisation save, and over how many pickups?"</p>
+      <small class="lbl">Source</small>
+      <p class="src">OR-Tools routing cut simulated travel distance by 8.1% (391 km) versus a nearest-stop baseline across 2,232 pickups and 140 area-days.</p>
+      <div class="tabs"><button class="on" data-r="a">Response A</button><button data-r="b">Response B</button></div>
+      <p class="resp" id="resp"></p>
+    </div>
+    <div class="card">
+      <small class="lbl">Rubric: tick what the response gets right</small>
+      <label class="chk"><input type="checkbox" data-k="acc"> Numbers match the source</label>
+      <label class="chk"><input type="checkbox" data-k="grd"> No facts beyond the source</label>
+      <label class="chk"><input type="checkbox" data-k="cmp"> Answers both parts of the question</label>
+      <label class="chk"><input type="checkbox" data-k="cls"> Clear and concise</label>
+      <button class="btn primary" id="judge">Run judge ▶</button>
+      <div class="verdict" id="verdict"><div class="ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16"/><circle id="arc" cx="18" cy="18" r="16"/></svg><b id="score">–</b></div><p id="vtext">Tick the rubric items, then run the judge.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2 class="sec"><span>04</span> Experience</h2>
+  <ol class="timeline">
+    <li>
+      <time>Sep 2026 – Dec 2026</time>
+      <h3>AI Data Specialist, LLM &amp; Multimodal AI · <span>Ethara AI</span></h3>
+      <ul>
+        <li>Built Docker and Harbor evaluation pipelines with automated tests, reference fixes and verification scripts, generating 100K Python regex test cases.</li>
+        <li>Reviewed 250+ open-source GitHub repos to turn real code issues into benchmark tasks, and traced how AI agents used tools, edited code and completed runs.</li>
+        <li>Analysed agent trajectories, Oracle/NOP baselines and mean rewards, and hardened checks through adversarial testing against reward hacking.</li>
+        <li>Ranked 500+ LLM responses for RLHF preference datasets (95%+ QA acceptance) across text, image, audio and video.</li>
+      </ul>
+    </li>
+    <li>
+      <time>Jun 2026 – Sep 2026</time>
+      <h3>Trainee Decision Scientist · <span>Mu Sigma</span></h3>
+      <ul>
+        <li>Cleaned and transformed raw pharmaceutical business data and fixed data quality gaps to prepare it for analysis.</li>
+        <li>Documented client operations and cross-system data flows, and contributed to KPI dashboards.</li>
+        <li>Turned business questions into structured analytical problems with analysts and business teams.</li>
+      </ul>
+    </li>
+    <li>
+      <time>2022 – 2026</time>
+      <h3>B.Tech, CSE (AI &amp; DS) · <span>G.L. Bajaj Institute of Technology and Management (AKTU)</span></h3>
+      <ul><li>CGPA 8.1 · CBSE XII 78% (2021) · CBSE X 87.3% (2019)</li></ul>
+    </li>
+  </ol>
+</section>
+
+<section id="research" class="reveal">
+  <h2 class="sec"><span>05</span> Research &amp; credentials</h2>
+  <div class="creds">
+    <article class="card"><small>Research paper · 2026</small><h3>Brain Tumor Detection and Multi-Class Classification Through Deep Convolutional Neural Networks</h3><p>Co-authored, accepted paper (Paper ID 333).</p></article>
+    <article class="card"><small>SAP · Sep 2025 – Sep 2026</small><h3>SAP Certified Associate: Back-End Developer, ABAP Cloud</h3><p>Certification in back-end development on SAP's ABAP Cloud.</p></article>
+    <article class="card"><small>AWS · Sep 2023</small><h3>AWS Academy Graduate: Cloud Foundations</h3><p>Training badge covering core AWS cloud concepts.</p></article>
+    <article class="card"><small>Achievements</small><h3>Hackathons &amp; problem solving</h3><p>Smart India Hackathon · HackOClock 2023 runner-up · 300+ LeetCode · 200+ GeeksforGeeks DSA problems.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2 class="sec"><span>06</span> Want to build something together?</h2>
+  <div class="contact">
+    <div>
+      <p>I'm open to full-time roles in AI evaluation, data analytics and AI engineering. Send me a note and I'll reply within a day.</p>
+      <ul class="clinks">
+        <li><a href="mailto:work.sonukumar03@gmail.com">✉ work.sonukumar03@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/sonu-kumar-s3540/" target="_blank" rel="noopener">in · linkedin.com/in/sonu-kumar-s3540</a></li>
+        <li><a href="https://github.com/35sonu" target="_blank" rel="noopener">⌥ github.com/35sonu</a></li>
+        <li><a href="assets/Sonu_Kumar_Resume.pdf" download>⇩ Résumé PDF</a></li>
+      </ul>
+    </div>
+    <form class="card form" id="cform">
+      <h3>Write to me</h3>
+      <div class="seg">
+        <label><input type="radio" name="reason" value="Full-time role" checked> Full-time role</label>
+        <label><input type="radio" name="reason" value="Project / freelance"> Project</label>
+        <label><input type="radio" name="reason" value="Something else"> Other</label>
+      </div>
+      <input name="name" placeholder="Your name" required>
+      <textarea name="msg" rows="5" placeholder="Your message" required></textarea>
+      <div class="ctas small">
+        <button type="button" class="btn" id="copyMsg">Copy message</button>
+        <button type="submit" class="btn primary">Open in email app →</button>
+      </div>
+      <p id="formNote" class="note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="modal" hidden><div class="modal-box card" role="dialog" aria-modal="true" aria-labelledby="mTitle"><button class="close" id="mClose" aria-label="Close">✕</button><div id="mBody"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<footer>
+  <p>© 2026 Sonu Kumar. Built with HTML, CSS and JavaScript.</p>
+  <a href="#top" aria-label="Back to top">↑</a>
+</footer>
+<script src="script.js"></script>
+</body>
 </html>

@@ -1,125 +1,37 @@
 # 🌟 Sonu Kumar — Portfolio Website
 
-Welcome to my personal portfolio website! This site showcases my work, skills, and passion for AI/DS, machine learning, and full-stack development.
+Personal portfolio of Sonu Kumar, AI Data Specialist and Data Analyst (B.Tech CSE, AI & DS).
 
-## 🚀 Live Demo  
-👉 [View Portfolio](https://35sonu.github.io/sonu-portfolio/)  
+## 🚀 Live Demo
+👉 [View Portfolio](https://35sonu.github.io/sonu-portfolio/)
 
 ---
 
 ## 📌 Features
-
-- ⚡ **Fast and Responsive Design** — Optimized for all devices (mobile, tablet, desktop)  
-- 🎨 **Modern UI** — Built with Tailwind CSS for clean, stylish visuals  
-- 🤖 **AI/ML Focus** — Showcases machine learning projects and data science skills
-- 🌱 **Accessible and SEO-Friendly**  
-- 🛠️ **Built with React + Vite + Tailwind CSS**  
-- 💬 **Smooth animations** with Framer Motion  
-- 🧩 **Achievements Section** — Hackathons, certifications, and coding profiles
-- 📞 **Contact Integration** — EmailJS powered contact form
-
----
+- 🖥️ **Live interactive terminal**: auto-playing benchmark, RLHF, WasteWise and NL-to-SQL runs, plus a shell (`help`, `projects`, `skills`, `sudo hire sonu`…)
+- ⚖️ **Eval playground**: score two model answers against a rubric and compare with a reference judge
+- 🗂️ **Filterable projects** with case-study pop-ups
+- ✨ **Animations**: particle background, cursor glow, 3D tilt cards, scroll reveals, typed headline
+- 🌗 **Light/dark theme**, responsive on mobile, tablet and desktop
 
 ## 🛠 Tech Stack
-
-| Technology | Description                       |
-|------------|------------------------------------|
-| ⚛️ React   | Front-end framework                |
-| ⚡ Vite    | Blazing fast build tool            |
-| 🌬 Tailwind CSS | Utility-first CSS framework |
-| 🎞 Framer Motion | Animations                  |
-| 📧 EmailJS | Contact form integration           |
-| 🔄 React Scroll | Smooth scrolling navigation   |
-| 🔗 Deployed on | (Vercel / Netlify / GitHub Pages) |
-
----
-
-## 📁 Project Structure
-
-```
-src/
-├── components/
-│   ├── aboutMeSection/
-│   ├── achievementsSection/
-│   ├── contactMeSection/
-│   ├── heroSection/
-│   ├── navbar/
-│   ├── projectsSection/
-│   ├── skillsSection/
-│   └── footer/
-├── framerMotion/ # Animation variants
-├── state/ # Redux store
-├── App.jsx # Main app component
-└── main.jsx # Entry point
-```
-
----
+Plain HTML, CSS and JavaScript. There's no build step: GitHub Pages serves the site straight from `main`.
 
 ## 📝 How to Run Locally
-
 ```bash
-# Clone the repository
 git clone https://github.com/35sonu/sonu-portfolio.git
-
-# Go into the directory
 cd sonu-portfolio
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
+python -m http.server 5500
+# open http://localhost:5500
 ```
 
-## 🏗️ Build for Production
-
-```bash
-# Build the project
-npm run build
-
-# Preview the build
-npm run preview
-```
-
----
-
-## 🎯 Key Projects
-
-- **WasteWise** — AI-powered waste management platform with 94% CNN accuracy
-- **Affiliate Tracking System** — Real-time conversion tracking with fraud detection
-- **Smart Farming Platform** — Android app connecting farmers with markets
-
----
-
-## 🏆 Achievements
-
-- 🥉 Smart India Hackathon Participant (Ministry of Education)
-- 🥈 Runner-up at HackOClock
-- 💻 250+ Problems solved on LeetCode
-- 📊 200+ Problems solved on GeeksforGeeks
-- 🎓 AWS & Android Development Certifications (AICTE)
-
----
-
-## 🙌 Acknowledgements
-
-- Tailwind CSS for utility-first styling
-- Framer Motion for smooth animations
-- Vite for fast development experience
-- React Icons for comprehensive icon library
-- EmailJS for contact form functionality
+The previous React + Vite version is kept on the `old-react-portfolio` branch.
 
 ---
 
 ## ✉️ Contact
-
-If you'd like to collaborate, provide feedback, or just connect:
-
-📧 **Email**: work.sonukumar03@gmail.com  
-📱 **Phone**: +91 6299461913  
-📍 **Location**: Greater Noida, UP, India  
-💼 **LinkedIn**: [linkedin.com/in/sonu-kumar](https://www.linkedin.com/in/sonu-kumar-s3540/)  
-💻 **GitHub**: [github.com/35sonu](https://github.com/35sonu)  
-🔗 **LeetCode**: [leetcode.com/u/35sonu](https://leetcode.com/u/35sonu/)  
-🎓 **Portfolio**: [Portfolio Website](https://35sonu.github.io/sonu-portfolio/)
-
+📧 **Email**: work.sonukumar03@gmail.com
+📍 **Location**: Greater Noida, UP, India
+💼 **LinkedIn**: [linkedin.com/in/sonu-kumar-s3540](https://www.linkedin.com/in/sonu-kumar-s3540/)
+💻 **GitHub**: [github.com/35sonu](https://github.com/35sonu)
+🔗 **LeetCode**: [leetcode.com/u/35sonu](https://leetcode.com/u/35sonu/)
